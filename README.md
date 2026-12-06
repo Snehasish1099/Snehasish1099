@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 
 ### 🧑‍💻 About Me
 
-- 🌱 2 years+ experience in **HTML, CSS, JS**, and passionate about **React.js** & **Next.js**
+- 🌱 3 years+ experience in **HTML, CSS, JS**, and passionate about **React.js** & **Next.js**
 - 🧠 Skilled in **Python, Django**, and now diving deep into **Node.js, Express, MongoDB**
 - 🛠 Building scalable, data-driven, full-stack web apps with solid UX
 - 💡 Problem-solver with strong knowledge of modern web development stacks
@@ -56,22 +56,6 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
 </p>
 
----
-
-### 🔥 GitHub Streak Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Snehasish1099&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snehasish1099&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 📈 GitHub Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Snehasish1099&theme=tokyo-night&hide_border=true" alt="Snehasish's GitHub activity graph" />
-</p>
 
 ---
 
